@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bubbled"
+version = "0.1.0"
+description = "Situated verification and information-preserving reconciliation"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Matthew Chenoweth Wright / Monolithic LLC"}]
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["bubbled"]
