@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "ledger_id": "sample-situated-claims-001",
+  "records": [
+    {
+      "id": "claim-A",
+      "claim": "The submitted proof is valid in the declared Lean environment.",
+      "bubble_id": "reviewer-alpha",
+      "status": "PASS",
+      "scope": "Lean version and dependency lockfile named in the review record.",
+      "assumptions": ["The checked source tree is the intended source tree."],
+      "evidence": ["Reproducible build log SHA-256: example-placeholder"],
+      "limitations": ["Does not establish that the formal model captures every real-world interpretation."],
+      "created_at": "2026-12-17T00:00:00Z",
+      "source": "illustrative-example"
+    },
+    {
+      "id": "claim-B",
+      "claim": "The proof's definitions adequately model the intended external phenomenon.",
+      "bubble_id": "reviewer-beta",
+      "status": "UNRESOLVED",
+      "scope": "Semantic correspondence between formal definitions and external target.",
+      "assumptions": [],
+      "evidence": [],
+      "limitations": ["No independent mapping argument or empirical validation supplied."],
+      "created_at": "2026-12-17T00:01:00Z",
+      "source": "illustrative-example",
+      "parents": ["claim-A"],
+      "reviewer_dependencies": ["Shared source document with reviewer-alpha"]
+    }
+  ]
+}
